@@ -5,7 +5,7 @@ Everything that differs between a dev laptop, a testnet deployment, and a
 future mainnet deployment lives here, sourced from environment variables
 (see .env.example). Nothing in this module should ever hold a literal
 secret or network-specific value — that defeats the point.
-"""
+""
 
 import re
 from functools import lru_cache
